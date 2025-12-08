@@ -63,7 +63,7 @@ function updateDisplay(rank) {
         `;
         display.classList.remove('empty');
     } else {
-        display.textContent = '선택하세요';
+        display.innerHTML = '';
         display.classList.add('empty');
     }
 }
@@ -500,8 +500,6 @@ document.getElementById('gameForm').addEventListener('submit', function(e) {
     displayGames();
     updateMonthSelect();
     displayBarChart(currentTab);
-
-    alert('게임 결과가 저장되었습니다!');
 });
 
 document.getElementById('monthSelect').addEventListener('change', function() {
