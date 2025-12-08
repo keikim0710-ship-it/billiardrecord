@@ -5,7 +5,7 @@ let currentMonth = 'all';
 
 const prizeAmounts = {
     1: 10000,
-    2: 5000,
+    2: 0,
     3: -5000,
     4: -15000
 };
